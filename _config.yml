@@ -67,9 +67,9 @@ disqus: # fromendworld
 # then copy repo_id / category_id from https://giscus.app into the fields below.
 giscus:
   repo: hebin-zhang/hebin-zhang.github.io
-  repo_id:
-  category: General
-  category_id:
+  repo_id: R_kgDOI5QQlg
+  category: Announcements
+  category_id: DIC_kwDOI5QQls4DMd-9
   mapping: pathname
   theme: preferred_color_scheme
 
