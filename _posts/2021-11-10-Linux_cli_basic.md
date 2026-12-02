@@ -1,6 +1,7 @@
 ---
 layout:     post
 title:      Linux命令行基础
+description: Linux 命令行入门：内核与发行版、常用命令与文件操作。
 date:       2021-11-10
 author:     hebin
 tags: [Linux, cli]

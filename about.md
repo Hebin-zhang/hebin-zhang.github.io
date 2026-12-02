@@ -3,17 +3,18 @@ layout: post
 title: About
 permalink: /about/
 comments: true
+description: Hebin's bioinformatics notes, projects and contact information.
 ---
 
 # Hey, I'm Hebin 👋
 
 <p>
-  <a href="https://count.getloli.com/"><img src="https://count.getloli.com/get/@:Hebin-zhang"></a>
-  <img src="https://weather-icon.journeyad.repl.co/@lanzhou?v=1" align="right">
+  <a href="https://count.getloli.com/"><img src="https://count.getloli.com/get/@:Hebin-zhang" alt="page views" title="累计加载次数" loading="eager"></a>
 </p>
 
 ## About me
-I am studying at Lanzhou University, majoring in bioinformatics.<br>
+I am a graduate student in bioinformatics, jointly trained by the University of Chinese Academy of Sciences and BGI, working on genomics and long-read sequencing.<br>
+I did my undergraduate study at Lanzhou University.<br>
 Hope our repo interests you.<br>
 Feel free to contact me, 喜んで!<br>
 <br>

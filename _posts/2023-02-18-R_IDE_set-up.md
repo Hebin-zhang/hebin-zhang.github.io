@@ -1,6 +1,7 @@
 ---
 layout:     post
 title:      R语言学习01：搭建开发环境
+description: R 与 RStudio 开发环境搭建，面向 R for Data Science 第二版。
 date:       2023-02-19
 author:     hebin
 tags: [R, Data science]

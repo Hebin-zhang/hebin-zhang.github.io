@@ -23,13 +23,13 @@ navigation:
   - name: Home
     url: /
   - name: About
-    url: /about
+    url: /about/
   - name: Archive
-    url: /archive
+    url: /archive/
   - name: Tags
-    url: /tags
+    url: /tags/
   - name: Links
-    url: /links
+    url: /links/
 
 # Pagination
 paginate: 8
@@ -63,12 +63,15 @@ footer-links:
 # You can find your shortname on the Settings page of your Disqus account
 disqus: # fromendworld
 
-# Gitalk
-gitalk:
-  clientID: fea7367337626c06808e
-  clientSecret: 7e83fc04de8197820b505740e9c975244685c237
-  repo: hebin-zhang.github.io
-  owner: hebin-zhang
+# Giscus: install https://github.com/apps/giscus on this repo, enable Discussions,
+# then copy repo_id / category_id from https://giscus.app into the fields below.
+giscus:
+  repo: hebin-zhang/hebin-zhang.github.io
+  repo_id:
+  category: General
+  category_id:
+  mapping: pathname
+  theme: preferred_color_scheme
 
 # Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
 google_analytics: G-7TNS0ZM86T
@@ -105,7 +108,7 @@ kramdown:
 
 # Set the Sass partials directory, as we're using @imports
 sass:
-  style: :expanded # You might prefer to minify using :compressed
+  style: :compressed
 
 # Use the following plug-ins
 plugins:

@@ -1,6 +1,7 @@
 ---
 layout:     post
 title:      Git操作与GitHub
+description: 命令行 Git 常用操作与 GitHub 仓库、SSH 密钥配置。
 date:       2021-12-11
 author:     hebin
 tags: [Github, Linux, cli]

@@ -714,6 +714,11 @@ footer {
     color: $base-lighten-color;
   }
 
+  .license-text {
+    font-size: $small-font-size;
+    color: $base-lighten-color;
+  }
+
   .svg-icon {
     display: block;
     font-size: 0;
@@ -753,6 +758,5 @@ footer {
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
-@import "gitalk";
 
 
